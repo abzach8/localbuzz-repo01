@@ -1,0 +1,29 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Install All Dependencies",
+			"type": "shell",
+			"command": "npm install && cd backend && npm install && cd ..",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Install All Dependencies",
+			"type": "shell",
+			"command": "npm install; if($?) { cd backend; npm install; cd .. }",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Setup Instructions",
+			"type": "shell",
+			"command": "echo \"Please install Node.js first, then run 'npm install' and 'cd backend && npm install'\"",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}

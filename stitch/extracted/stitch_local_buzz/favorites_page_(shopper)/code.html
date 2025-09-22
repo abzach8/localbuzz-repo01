@@ -1,0 +1,193 @@
+<html>
+  <head>
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="" />
+    <link
+      rel="stylesheet"
+      as="style"
+      onload="this.rel='stylesheet'"
+      href="https://fonts.googleapis.com/css2?display=swap&amp;family=Manrope%3Awght%40400%3B500%3B700%3B800&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900"
+    />
+
+    <title>Stitch Design</title>
+    <link rel="icon" type="image/x-icon" href="data:image/x-icon;base64," />
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  </head>
+  <body>
+    <div
+      class="relative flex h-auto min-h-screen w-full flex-col bg-[#f8fbfc] justify-between group/design-root overflow-x-hidden"
+      style='font-family: Manrope, "Noto Sans", sans-serif;'
+    >
+      <div>
+        <div class="flex items-center bg-[#f8fbfc] p-4 pb-2 justify-between">
+          <h2 class="text-[#0d181b] text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pl-12">Favorites</h2>
+          <div class="flex w-12 items-center justify-end">
+            <button
+              class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 bg-transparent text-[#0d181b] gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0"
+            >
+              <div class="text-[#0d181b]" data-icon="MagnifyingGlass" data-size="24px" data-weight="regular">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                  <path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+                </svg>
+              </div>
+            </button>
+          </div>
+        </div>
+        <h3 class="text-[#0d181b] text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4">Stores</h3>
+        <div class="flex overflow-y-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+          <div class="flex items-stretch p-4 gap-8">
+            <div class="flex h-full flex-1 flex-col gap-4 text-center rounded-lg min-w-32 pt-4">
+              <div
+                class="bg-center bg-no-repeat aspect-square bg-cover rounded-full flex flex-col self-center w-full"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCUo-tK0u-YVAH9KIvE6mvOZYbCCVMSfrMyQuUQCIRCA1HIsDG4vaTwgXlSDckz0UWS3wx5Qfq2RNXGdXdBmc5Dt3S_OnDsZqWD_wLCDCWv_CnxoIpCPvuoT92nWJvhSes-GEpYk9d-d98BpNMqDk1Rz6Fe8lGPUaYsb8DaKPlARb7_qRFBL1jAW8rMUvAC1QvZ1v_sOm62dWBFfA0MmewyaRiXGWdVIEpk6uBt6hB21mih9wxsquf1h1F1P_Nih-rorYscaLz-rw");'
+              ></div>
+              <div>
+                <p class="text-[#0d181b] text-base font-medium leading-normal">The Daily Grind</p>
+                <p class="text-[#4c869a] text-sm font-normal leading-normal">Coffee &amp; Pastries</p>
+              </div>
+            </div>
+            <div class="flex h-full flex-1 flex-col gap-4 text-center rounded-lg min-w-32 pt-4">
+              <div
+                class="bg-center bg-no-repeat aspect-square bg-cover rounded-full flex flex-col self-center w-full"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBZgVAsPATounstCcTmSf9WZc9SaGg1AzTvJCtvHP6-HHCBgTx0T4tJu2Otr0FlBiztwRpYUTcoe1Xd3dvslUjpcTQsm-lvSLiobPD--ildI26zpukxaUfa-3-rdUwRGU81tMHzLAlA7dqJD6G2BCjY_DrZdcBfkzR41sS7vRGrmzCVaWYKv2bYa6L3yHDJd0q_eSiNck2Rwf-LH16cfcbJXAvDFCyaJC9ssGh9h5sVz22DvproH7egrFTx-2RrQnQ1XlVc0R5J5g");'
+              ></div>
+              <div>
+                <p class="text-[#0d181b] text-base font-medium leading-normal">Fresh Harvest Market</p>
+                <p class="text-[#4c869a] text-sm font-normal leading-normal">Organic Groceries</p>
+              </div>
+            </div>
+            <div class="flex h-full flex-1 flex-col gap-4 text-center rounded-lg min-w-32 pt-4">
+              <div
+                class="bg-center bg-no-repeat aspect-square bg-cover rounded-full flex flex-col self-center w-full"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBMqPqRdSfO7tpZM49bqQ8BpDl5YwmMFKXvxpyx9gdtT-XdUXni-NLJ6dqKHFgJCuSbVPaVCFXBsKwA90IgPkTkhprQZFNtAN92YTxajRu6s4j5mcuvagd-5emh9CcnWpjb4-_xpHPGV9AVGFR25DXVZLCLZjY6_BZ3wevzg8ZTqdgS5DGThPiV_9zA7digo6Ra8E7ICdpm98hOX233c9M4WOv13DFO_jKcrRm3rNnaRwc1xNpaqcI9xk-TXKwqgwWHlWNkw8DQGw");'
+              ></div>
+              <div>
+                <p class="text-[#0d181b] text-base font-medium leading-normal">Urban Eats</p>
+                <p class="text-[#4c869a] text-sm font-normal leading-normal">Quick Bites</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <h3 class="text-[#0d181b] text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4">Items</h3>
+        <div class="flex items-center gap-4 bg-[#f8fbfc] px-4 min-h-[72px] py-2 justify-between">
+          <div class="flex items-center gap-4">
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-14"
+              style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCmVAybdeR8vURgRpRj2f2CBeYqM0sNiydz-NnvK5XKKa3V3BD3p5qbyLz_JNyETGwCMwNR78UXh-ht_a46VZKXGR7Q_8haLMf6d-b1oCjTjYMUlbRWJfTwWX1Z9l2YSHxBv0yCji8E_TBqfgW2Cg1L-xeNGnwwQ8tOsrK_XZS8kYB34PXSRQjqa0xWTE4S9zGVFPiB5bVh3jJ14RyrAb0IRYOt5biS7eFAk1MmFaLhpVqxr8REnGEjcQW983Ho-4J7QY7rlFn4TA");'
+            ></div>
+            <div class="flex flex-col justify-center">
+              <p class="text-[#0d181b] text-base font-medium leading-normal line-clamp-1">Artisan Coffee Blend</p>
+              <p class="text-[#4c869a] text-sm font-normal leading-normal line-clamp-2">INR 120</p>
+            </div>
+          </div>
+          <div class="shrink-0">
+            <div class="text-[#0d181b] flex size-7 items-center justify-center" data-icon="Heart" data-size="24px" data-weight="regular">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                <path
+                  d="M178,32c-20.65,0-38.73,8.88-50,23.89C116.73,40.88,98.65,32,78,32A62.07,62.07,0,0,0,16,94c0,70,103.79,126.66,108.21,129a8,8,0,0,0,7.58,0C136.21,220.66,240,164,240,94A62.07,62.07,0,0,0,178,32ZM128,206.8C109.74,196.16,32,147.69,32,94A46.06,46.06,0,0,1,78,48c19.45,0,35.78,10.36,42.6,27a8,8,0,0,0,14.8,0c6.82-16.67,23.15-27,42.6-27a46.06,46.06,0,0,1,46,46C224,147.61,146.24,196.15,128,206.8Z"
+                ></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center gap-4 bg-[#f8fbfc] px-4 min-h-[72px] py-2 justify-between">
+          <div class="flex items-center gap-4">
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-14"
+              style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCXkIfz-S7NgEeV_mlXqOOYfZNMnZWmoMjqESry68ydWe-8fHgkq8RCmkTWjbDiig9nGL03odIBW432CLwzcTZJRoWdRxlBLD64CshpBCjdkCh_ubPbYC4qhB8MhdJwWQrxR7QIpWCxwed3kx9lV79g3m7LmufJplbva0f6rXIa0jna1g4wvPcP7ATnbZuqlC4GfzeeUf1mnobUjVn7PbL7KtC4fQmEiyMOr7Fx2Zpgte6I3XzYSzOtj4U8yBJJFMwGzkcCXEfMAA");'
+            ></div>
+            <div class="flex flex-col justify-center">
+              <p class="text-[#0d181b] text-base font-medium leading-normal line-clamp-1">Organic Avocado</p>
+              <p class="text-[#4c869a] text-sm font-normal leading-normal line-clamp-2">INR 250</p>
+            </div>
+          </div>
+          <div class="shrink-0">
+            <div class="text-[#0d181b] flex size-7 items-center justify-center" data-icon="Heart" data-size="24px" data-weight="regular">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                <path
+                  d="M178,32c-20.65,0-38.73,8.88-50,23.89C116.73,40.88,98.65,32,78,32A62.07,62.07,0,0,0,16,94c0,70,103.79,126.66,108.21,129a8,8,0,0,0,7.58,0C136.21,220.66,240,164,240,94A62.07,62.07,0,0,0,178,32ZM128,206.8C109.74,196.16,32,147.69,32,94A46.06,46.06,0,0,1,78,48c19.45,0,35.78,10.36,42.6,27a8,8,0,0,0,14.8,0c6.82-16.67,23.15-27,42.6-27a46.06,46.06,0,0,1,46,46C224,147.61,146.24,196.15,128,206.8Z"
+                ></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center gap-4 bg-[#f8fbfc] px-4 min-h-[72px] py-2 justify-between">
+          <div class="flex items-center gap-4">
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-14"
+              style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDNuAapdzbjWnkSECJXoe0NAodELLWhQEfaENz9WXDOrtCkgMu6AovMfggPJadZS1aW23-IivSNKnPnDjDJ_5smKFeX1Ha52G9FkDGOLgNYZeg7SLh0TXRVIhvJ_0tmltHPuePM9QCv_PGYGW83OPEs7pIUZgobJbCb8JuWMEL4ZxUe3t-c0XN1wvR2mZjlWT5Sho_ZUefdcpQLJEBYzK9GDcdU00JhV3frUxBH3bojrWqQ8dKvgQwcruFueBbKdyjGcJH82g_8Ew");'
+            ></div>
+            <div class="flex flex-col justify-center">
+              <p class="text-[#0d181b] text-base font-medium leading-normal line-clamp-1">Chicken Salad Sandwich</p>
+              <p class="text-[#4c869a] text-sm font-normal leading-normal line-clamp-2">INR 80</p>
+            </div>
+          </div>
+          <div class="shrink-0">
+            <div class="text-[#0d181b] flex size-7 items-center justify-center" data-icon="Heart" data-size="24px" data-weight="regular">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                <path
+                  d="M178,32c-20.65,0-38.73,8.88-50,23.89C116.73,40.88,98.65,32,78,32A62.07,62.07,0,0,0,16,94c0,70,103.79,126.66,108.21,129a8,8,0,0,0,7.58,0C136.21,220.66,240,164,240,94A62.07,62.07,0,0,0,178,32ZM128,206.8C109.74,196.16,32,147.69,32,94A46.06,46.06,0,0,1,78,48c19.45,0,35.78,10.36,42.6,27a8,8,0,0,0,14.8,0c6.82-16.67,23.15-27,42.6-27a46.06,46.06,0,0,1,46,46C224,147.61,146.24,196.15,128,206.8Z"
+                ></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="flex gap-2 border-t border-[#e7f0f3] bg-[#f8fbfc] px-4 pb-3 pt-2">
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#4c869a]" href="#">
+            <div class="text-[#4c869a] flex h-8 items-center justify-center" data-icon="House" data-size="24px" data-weight="regular">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                <path
+                  d="M218.83,103.77l-80-75.48a1.14,1.14,0,0,1-.11-.11,16,16,0,0,0-21.53,0l-.11.11L37.17,103.77A16,16,0,0,0,32,115.55V208a16,16,0,0,0,16,16H96a16,16,0,0,0,16-16V160h32v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V115.55A16,16,0,0,0,218.83,103.77ZM208,208H160V160a16,16,0,0,0-16-16H112a16,16,0,0,0-16,16v48H48V115.55l.11-.1L128,40l79.9,75.43.11.1Z"
+                ></path>
+              </svg>
+            </div>
+            <p class="text-[#4c869a] text-xs font-medium leading-normal tracking-[0.015em]">Home</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#4c869a]" href="#">
+            <div class="text-[#4c869a] flex h-8 items-center justify-center" data-icon="Receipt" data-size="24px" data-weight="regular">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                <path
+                  d="M72,104a8,8,0,0,1,8-8h96a8,8,0,0,1,0,16H80A8,8,0,0,1,72,104Zm8,40h96a8,8,0,0,0,0-16H80a8,8,0,0,0,0,16ZM232,56V208a8,8,0,0,1-11.58,7.15L192,200.94l-28.42,14.21a8,8,0,0,1-7.16,0L128,200.94,99.58,215.15a8,8,0,0,1-7.16,0L64,200.94,35.58,215.15A8,8,0,0,1,24,208V56A16,16,0,0,1,40,40H216A16,16,0,0,1,232,56Zm-16,0H40V195.06l20.42-10.22a8,8,0,0,1,7.16,0L96,199.06l28.42-14.22a8,8,0,0,1,7.16,0L160,199.06l28.42-14.22a8,8,0,0,1,7.16,0L216,195.06Z"
+                ></path>
+              </svg>
+            </div>
+            <p class="text-[#4c869a] text-xs font-medium leading-normal tracking-[0.015em]">Orders</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 rounded-full text-[#0d181b]" href="#">
+            <div class="text-[#0d181b] flex h-8 items-center justify-center" data-icon="Heart" data-size="24px" data-weight="fill">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                <path
+                  d="M240,94c0,70-103.79,126.66-108.21,129a8,8,0,0,1-7.58,0C119.79,220.66,16,164,16,94A62.07,62.07,0,0,1,78,32c20.65,0,38.73,8.88,50,23.89C139.27,40.88,157.35,32,178,32A62.07,62.07,0,0,1,240,94Z"
+                ></path>
+              </svg>
+            </div>
+            <p class="text-[#0d181b] text-xs font-medium leading-normal tracking-[0.015em]">Favorites</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#4c869a]" href="#">
+            <div class="text-[#4c869a] flex h-8 items-center justify-center" data-icon="User" data-size="24px" data-weight="regular">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                <path
+                  d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"
+                ></path>
+              </svg>
+            </div>
+            <p class="text-[#4c869a] text-xs font-medium leading-normal tracking-[0.015em]">Profile</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#4c869a]" href="#">
+            <div class="text-[#4c869a] flex h-8 items-center justify-center" data-icon="PresentationChart" data-size="24px" data-weight="regular">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                <path
+                  d="M216,40H136V24a8,8,0,0,0-16,0V40H40A16,16,0,0,0,24,56V176a16,16,0,0,0,16,16H79.36L57.75,219a8,8,0,0,0,12.5,10l29.59-37h56.32l29.59,37a8,8,0,1,0,12.5-10l-21.61-27H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,136H40V56H216V176ZM104,120v24a8,8,0,0,1-16,0V120a8,8,0,0,1,16,0Zm32-16v40a8,8,0,0,1-16,0V104a8,8,0,0,1,16,0Zm32-16v56a8,8,0,0,1-16,0V88a8,8,0,0,1,16,0Z"
+                ></path>
+              </svg>
+            </div>
+            <p class="text-[#4c869a] text-xs font-medium leading-normal tracking-[0.015em]">Insights</p>
+          </a>
+        </div>
+        <div class="h-5 bg-[#f8fbfc]"></div>
+      </div>
+    </div>
+  </body>
+</html>
